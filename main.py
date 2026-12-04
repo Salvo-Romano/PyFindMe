@@ -100,7 +100,7 @@ class GameGUI:
         # 2. IA NEURO-SIMBOLICA (Unica istanza pulita, state_dim=14 multi-classe)
         self.vocab = CTLVocabulary(ATOMIC_PROPS)
         self.masker = GrammarMasker(self.vocab)
-        self.neuro_symbolic_ai = NeuroSymbolicAI(vitamin_client, user_predictor, vocab, masker, ablation_mode=ABLATION_MODE)
+        self.neuro_symbolic_ai = NeuroSymbolicAI(self.vitamin_client, self.user_predictor, self.vocab, self.masker, ablation_mode=ABLATION_MODE)
         self._load_neuro_weights()
 
         self.active_logic_ai = self.neuro_symbolic_ai
