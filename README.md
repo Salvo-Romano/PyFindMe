@@ -9,7 +9,7 @@
 [![Pygame](https://img.shields.io/badge/Frontend-Pygame-green)](https://www.pygame.org/)
 [![Demo Video](https://img.shields.io/badge/YouTube-Demo_Video-FF0000?logo=youtube&logoColor=white)](https://youtu.be/9utymNhCA1o)
 
-*Vadim Malvone (Télécom Paris) · Aniello Murano & Salvatore Romano (University of Naples Federico II)*
+*Salvatore Romano (University of Naples Federico II) · Vadim Malvone (Télécom Paris) · Aniello Murano (University of Naples Federico II)*
 
 [Watch the Demo Video](https://youtu.be/9utymNhCA1o) · [Installation](#installation--usage) · [Architecture](#architecture) · [Citation](#citation)
 
@@ -177,9 +177,9 @@ PyFindMe/
 If you use **PyFindMe** or **LogicFighters** in your research, please cite:
 
 ```bibtex
-@inproceedings{malvone2027pyfindme,
+@inproceedings{romano2027pyfindme,
   title     = {PyFindMe: Live CTL Model Checking with Context-Aware Player Modeling},
-  author    = {Malvone, Vadim and Murano, Aniello and Romano, Salvatore},
+  author    = {Romano, Salvatore and Malvone, Vadim and Murano, Aniello},
   booktitle = {Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)},
   year      = {2027},
   note      = {Demonstration Track}
