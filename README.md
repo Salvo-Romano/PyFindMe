@@ -4,7 +4,7 @@
 
 **Live CTL Model Checking with Context-Aware Player Modeling**
 
-[![AAMAS 2027](https://img.shields.io/badge/AAMAS_2027-Demonstration_Track-blue)](https://github.com/Salvo-Romano/PyFindMe)
+[![AAMAS 2027](https://img.shields.io/badge/AAMAS_2027-Demo_Submission-blue)](https://github.com/Salvo-Romano/PyFindMe)
 [![Python 3](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Pygame](https://img.shields.io/badge/Frontend-Pygame-green)](https://www.pygame.org/)
 [![Demo Video](https://img.shields.io/badge/YouTube-Demo_Video-FF0000?logo=youtube&logoColor=white)](https://youtu.be/9utymNhCA1o)
@@ -174,15 +174,22 @@ PyFindMe/
 
 ## Citation
 
-If you use **PyFindMe** or **LogicFighters** in your research, please cite:
+A dedicated citation for **PyFindMe** will be added here if and when the paper is accepted for publication. In the meantime, if you use this framework or **LogicFighters** in your research, please cite the earlier *FindMe* works:
 
 ```bibtex
-@inproceedings{romano2027pyfindme,
-  title     = {PyFindMe: Live CTL Model Checking with Context-Aware Player Modeling},
-  author    = {Romano, Salvatore and Malvone, Vadim and Murano, Aniello},
-  booktitle = {Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)},
-  year      = {2027},
+@inproceedings{aruta2025findme,
+  title     = {FindMe: A Prototype Videogame AI based on CTL with an Optimized Synthesis Algorithm},
+  author    = {Aruta, Marco and Malvone, Vadim and Murano, Aniello and Palma, Vincenzo Pio and Romano, Salvatore},
+  booktitle = {Proceedings of the 24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2025)},
+  year      = {2025},
   note      = {Demonstration Track}
+}
+
+@inproceedings{romano2026findmereforged,
+  title     = {FindMe Reforged: Temporal Logic AI for Richer Videogame Scenarios},
+  author    = {Romano, Salvatore and Malvone, Vadim and Murano, Aniello and Palma, Vincenzo Pio},
+  booktitle = {Proceedings of the 18th International Conference on Agents and Artificial Intelligence (ICAART 2026)},
+  year      = {2026}
 }
 ```
 
