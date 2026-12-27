@@ -1,0 +1,26 @@
+# Cache e file temporanei di Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambienti virtuali
+venv/
+.venv/
+env/
+
+# Configurazioni locali di editor e sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Segreti e chiavi API (da non caricare mai)
+.env
+*.key
+
+# File generati a runtime dalla demo
+model.txt
+
+# Eventuali pesi o modelli neurali (sicurezza extra)
+*.pth
+*.pt
