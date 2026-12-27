@@ -324,7 +324,7 @@ class GameGUI:
             npc_action = self.bt_ai.decide_action(self.state, npc_role="npc")
             self.finalize_turn(npc_action)
             
-        elif self.selected_ai in ["Pure Logic", "Neuro-Symbolic"]:
+        elif self.selected_ai in ["Pure Logic"]:
             self.state.npc.char_class = self.selected_npc_class
             npc_action = self.active_logic_ai.decide_action(
                 self.state, 
@@ -438,7 +438,7 @@ class GameGUI:
         if valid_actions and self.player_action not in valid_actions:
             self.player_action = valid_actions[0]
         
-        if self.selected_ai in ["Pure Logic", "Neuro-Symbolic"] and not self.state.is_finished():
+        if self.selected_ai in ["Pure Logic"] and not self.state.is_finished():
             self.active_logic_ai.evaluate_post_turn(self.state, self.last_executed_p_action, self.last_executed_n_action)
         
     def get_active_buttons(self):
@@ -697,7 +697,6 @@ class GameGUI:
             "n_ranger":  ("RANGER",         self.selected_npc_class == "Ranger",     (185, 60, 52)),
             "ai_bt":     ("BEHAVIOR TREE",  self.selected_ai == "Behavior Tree",     (175, 130, 42)),
             "ai_logic":  ("PURE LOGIC",     self.selected_ai == "Pure Logic",        (175, 130, 42)),
-            "ai_neuro":  ("NEURO-SYMBOLIC", self.selected_ai == "Neuro-Symbolic",    (175, 130, 42)),
         }
 
         for key, rect in self.sel_buttons.items():
@@ -730,7 +729,6 @@ class GameGUI:
             "n_ranger":  lambda: setattr(self, "selected_npc_class", "Ranger"),
             "ai_bt":     lambda: setattr(self, "selected_ai", "Behavior Tree"),
             "ai_logic":  lambda: setattr(self, "selected_ai", "Pure Logic"),
-            "ai_neuro":  lambda: setattr(self, "selected_ai", "Neuro-Symbolic"),
         }
         
         for key, rect in self.sel_buttons.items():
@@ -946,9 +944,8 @@ class GameGUI:
         
         panel_rect = pygame.Rect(self.arena_w, 0, self.panel_w, self.height)
         
-        # Abilitato il TreeViewer sia per Pure Logic sia per Neuro-Symbolic!
         self._draw_panel_toggle_tab(mouse_pos)
-        if self.show_tree_overlay and self.selected_ai in ["Pure Logic", "Neuro-Symbolic"] and getattr(self.active_logic_ai, "horizon_tree", None):
+        if self.show_tree_overlay and self.selected_ai in ["Pure Logic"] and getattr(self.active_logic_ai, "horizon_tree", None):
             self.tree_viewer.draw(
                 self.screen, self.active_logic_ai.horizon_tree,
                 self.font_sub, self.font_small,
