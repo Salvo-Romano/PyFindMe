@@ -24,10 +24,10 @@ class PureLogicAI:
         # ------------------------------------
         
         self.formulas = [
-            "E(Alive_N U Dead_P)",                                      
-            "E(Alive_N U (Horizon and LowHP_P))",                         
-            "E(Alive_N U (Horizon and SpecialReady_N and HP_Advantage_N))", 
-            "E(Alive_N U Horizon)"                                      
+            "E(Alive_N U (Dead_P and Alive_N))",                                      
+            "E(Alive_N U (Horizon and Alive_N and LowHP_P))",                         
+            "E(Alive_N U (Horizon and Alive_N and SpecialReady_N and HP_Advantage_N))", 
+            "E(Alive_N U (Horizon and Alive_N))"                                      
         ]
 
     def shutdown(self):
